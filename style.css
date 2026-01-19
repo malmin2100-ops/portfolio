@@ -1,0 +1,326 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --text-color:#F2EEE8;
+    --nav-color:#4E0A0B;
+   /* --btn-color:#9DAD71;*/
+    --bg-color:#E38792;
+}
+body{
+    background-color: var(--bg-color);
+}
+
+/*Navigation bar*/
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: -5px 3px 14px -2px rgba(78, 10, 11, 1);
+
+    width: 100%;
+    height: 60px;
+    background-color: var(--nav-color);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 80%;
+    
+}
+nav ul{
+    width: 400px;
+    height: 50px;
+    /*background-color: steelblue;*/
+
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    margin-left: 15px;
+    /* margin-right: 80px;*/
+}
+nav ul li a{
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1.3rem;
+
+    /*background-color: yellowgreen;*/
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+nav ul li a:hover{
+    background-color: var(--text-color);
+    color: var(--nav-color);
+}
+
+/*Home section*/
+#home{
+    width: 100%;
+    height: 350px;
+    /*background-color: var(--bg-color);*/
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#home div{
+    width: 650px;
+    height: 60%;
+    /*background-color: violet;*/
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+    
+}
+#home div h1{
+    font-size: 3rem;
+    color: var(--text-color);
+    
+}
+#home div span{
+    font-size: 1.3rem;
+    
+}
+#home div button{
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    background-color: var(--nav-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: 10px;
+}
+#home div button:hover{
+    opacity: 0.9;
+}
+/*home section end*/
+
+/*profile*/
+#profile{
+    width: 100%;
+    height: 300px;
+    /*background-color: lightgreen;*/
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+#profile .profile-div{
+    width: 80%;
+    height:90%;
+    /*background-color: lightcoral;*/
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#profile .profile-div h2{
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+#profile .profile-div .imgText{
+    width: 70%;
+    height: 70%;
+    /*background-color: lightskyblue;*/
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#profile .profile-div .imgText img{
+    width: 200px;
+    border-radius: 100px;
+    border: 3px solid var(--nav-color);
+}
+
+#profile .profile-div .imgText p{
+    width: 550px;
+    height: 120px;
+    /*background-color: mediumaquamarine;*/
+    text-align: center;
+    line-height: 30px;
+    font-size: 1.3rem;
+}
+/*profile end*/
+
+/*Skill*/
+#skill{
+    width: 100%;
+    height: 650px;
+    color: var(--text-color);
+    /*background-color: mediumturquoise;*/
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+#skill .firstBox, .secBox{
+    width: 80%;
+    height: 280px;
+    /*background-color: lightsalmon;*/
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+#skill .firstBox .text, .secBox .text{
+    width: 470px;
+    height: 100%;
+    background-color: var(--nav-color);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.text:hover{
+    box-shadow: -7px 9px 17px -1px rgba(78, 10, 11, 1);
+}
+.text h2{
+    color: var(--text-color);
+}
+.text ul{
+    width: 90%;
+    height: 200px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+    padding-left: 20px;
+
+    font-size: 1.3rem;
+    color: var(--text-color);
+}
+/*Skill end*/
+
+/*Contact section*/
+#contact{
+    width: 100%;
+    height: 300px;
+    /*background-color: wheat;*/
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#contact .contactText{
+    width: 350px;
+    height: 200px;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    /*background-color: mediumvioletred;*/
+}
+
+#contact .contactText table tr td:hover{
+    color: var(--nav-color);
+    cursor: pointer;
+}
+
+#contact .contactMap{
+    width: 400px;
+    height: 200px;
+    background-color: mediumvioletred;
+}
+.contactMap iframe{
+    width: 100%;
+    height: 100%;
+}
+/*Contact section end*/
+
+/*Footer sectiion*/
+
+footer{
+    width: 100%;
+    height: 40px;
+    background-color: var(--nav-color);
+    color: var(--text-color);
+    line-height:25px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+@media (max-width: 768px){
+   nav{
+    justify-content: center;
+   }
+   nav .logo img{
+    display: none;
+   }
+
+   #home {
+    height: 400px;
+    text-align: center;
+    line-height: 60px;
+    margin-top: 50px;
+   }
+   
+   #profile{
+    width: 100%;
+    height: 400px;
+    margin-bottom: 100px;
+   }
+
+   #profile .profile-div{
+    height: 100%;
+   }
+
+   #profile .profile-div .imgText{
+    height: 300px;
+    width: 100%;
+    flex-direction: column;
+   }
+
+   #profile .profile-div .imgText p{
+    width: 90%;
+   }
+
+   #skill{
+    width: 100%;
+    height: 1400px;
+   }
+
+   #skill .firstBox, .secBox{
+    height: 1300px;
+    flex-direction: column;
+   }
+
+   #skill .firstBox .text, .secBox .text{
+    width: 400px;
+    height: 300px;
+   }
+
+   #contact{
+    flex-direction: column;
+    height: 450px;
+    margin-bottom: 20px;
+   }
+}
